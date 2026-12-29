@@ -8,14 +8,14 @@
 }
 
 .kucuk_kutu {
-    background-color: hsl(224, 36%, 15%);
+    background-color: hsl(224 36% 15%);
     width: 100%;
     max-width: 28.75rem;
-    padding: 2.75rem 1.5rem;
+    padding: clamp(1.5rem, 4vw, 2.75rem) clamp(1rem, 3vw, 1.5rem);
     border-radius: 0.625rem;
     color: #fff;
     text-align: right;
-    margin-bottom: 1.25rem;
+    margin-block-end: 1.25rem;
     box-sizing: border-box;
 }
 
@@ -187,7 +187,7 @@ body.tema-2 .tema_anahtar {
     background-color: hsl(0, 5%, 81%);
 }
 
-.tema-2 .tema_secici:checked{
+.tema-2 .tema_secici:checked {
     background-color: hsl(25, 98%, 40%);
 }
 
@@ -229,6 +229,6 @@ body.tema-3 .tema_anahtar {
     background-color: hsl(268, 71%, 12%);
 }
 
-.tema-3 .tema_secici:checked{
+.tema-3 .tema_secici:checked {
     background-color: hsl(176, 100%, 44%);
 }
