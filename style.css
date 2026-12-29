@@ -15,7 +15,7 @@
     border-radius: 0.625rem;
     color: #fff;
     text-align: right;
-    margin-block-end: 1.25rem;
+    margin-block-end: clamp(0.75rem, 2vw, 1.25rem);
     box-sizing: border-box;
 }
 
