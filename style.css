@@ -229,6 +229,6 @@ body.tema-3 .tema_anahtar {
     background-color: hsl(268, 71%, 12%);
 }
 
-body.tema-3 .tema_secici:checked {
+.tema-3 .tema_secici:checked{
     background-color: hsl(176, 100%, 44%);
 }
