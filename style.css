@@ -187,7 +187,7 @@ body.tema-2 .tema_anahtar {
     background-color: hsl(0, 5%, 81%);
 }
 
-body.tema-2 .tema_secici:checked {
+.tema-2 .tema_secici:checked{
     background-color: hsl(25, 98%, 40%);
 }
 
