@@ -83,7 +83,7 @@
 .ekran_metni {
     font-size: 2.5rem;
     font-weight: 700;
-    padding-right: 1rem;
+    padding-inline-end: 1rem;
 }
 
 .ust_bar {
