@@ -2,42 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   <link rel="stylesheet" href="style.css">
-  
+
   <title>Frontend Mentor | Calculator app</title>
-
-
 </head>
 <body class="arka_renk">
 
-<div class="ust_bar">
-  <span class="logo">calc</span>
+  <main>
+    <div class="ust_bar">
+      <h1 class="logo">calc</h1>
 
-  <div class="tema_grup">
-      <span class="tema_baslik">THEME</span>
-      <div class="tema_kutu">
-        <div class="tema_sayilar">
-          <label for="tema1">1</label>
-          <label for="tema2">2</label>
-          <label for="tema3">3</label>
-        </div>
-        <div class="tema_anahtar">
-          <input type="radio" name="tema" id="tema1" value="1" checked>
-          <input type="radio" name="tema" id="tema2" value="2">
-          <input type="radio" name="tema" id="tema3" value="3">
+      <div class="tema_grup">
+        <span class="tema_baslik">THEME</span>
+        <div class="tema_kutu">
+          <div class="tema_sayilar">
+            <label for="tema1">1</label>
+            <label for="tema2">2</label>
+            <label for="tema3">3</label>
+          </div>
+          <div class="tema_anahtar">
+            <input type="radio" name="tema" id="tema1" value="1" class="tema_secici" checked>
+            <input type="radio" name="tema" id="tema2" value="2" class="tema_secici">
+            <input type="radio" name="tema" id="tema3" value="3" class="tema_secici">
+          </div>
         </div>
       </div>
     </div>
-  </div>
-  
-  <div class="kucuk_kutu">
-    <span id="sayi" class="ekran_metni">0</span>
-  </div>
 
-  <div class="buyuk_kutu">
+    <div class="kucuk_kutu">
+      <span id="sayi" class="ekran_metni">0</span>
+    </div>
+
     <div class="buyuk_kutu">
       <button type="button" class="hesap_btn">7</button>
       <button type="button" class="hesap_btn">8</button>
@@ -58,12 +56,8 @@
       <button type="button" class="mavi_btn genis_btn">RESET</button>
       <button type="button" class="turuncu_btn">=</button>
     </div>
-</div>
+  </main>
 
-
-  
-  
-
-<script src="app.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
